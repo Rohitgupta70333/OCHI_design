@@ -1,8 +1,11 @@
-import React from 'react'
-function App(){
+import Navbar from './components/navbar'
+
+const App = () => {
   return (
-    <div className='w-full h-screen bg-zinc-900'>
+    <div className='w-full h-screen bg-zinc-900 text-white'>
+      <Navbar/>
     </div>
   )
 }
-export default App;
+
+export default App

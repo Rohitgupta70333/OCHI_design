@@ -1,1 +1,9 @@
 @import "tailwindcss";
+
+.custom-ease {
+  transition-timing-function: cubic-bezier(.215,.61,.355,1);
+}
+
+.hover\:rotate-x-12:hover {
+  transform: rotateX(45deg);
+}
