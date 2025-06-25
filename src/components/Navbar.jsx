@@ -14,7 +14,7 @@ const navbar = () => {
         </div>
         <div className='links flex gap-10'>
             {["Services","Our Work","About Us","Insights","Contact"].map((item,index)=>(
-                <a key={index} className={`block relative transition-transform duration-500 custom-ease hover:scale-105 text-lg capitalize font-light ${index===4 && "ml-32" }`}>{item}</a>
+                <a key={index} className={` block relative transition-transform duration-500 custom-ease hover:scale-105 text-lg capitalize font-light ${index===4 && "ml-32" }`}>{item}</a>
             ))}
         </div>
     </div>
