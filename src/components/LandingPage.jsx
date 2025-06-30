@@ -6,12 +6,18 @@ const LandingPage = () => {
     <div className='w-full h-screen bg-zinc-900  pt-1'>
         <div className='textStructure mt-52 px-20'>
             {["we Create","Eye-Opening","Presentations"].map((item,index)=>{
-                return   <div className='masker'>
-                <h1 className='uppercase text-[7.5vw] leading-[6vw] tracking-tighter font-medium font-["Founders_Grotesk"]'>{item}</h1>
+                return (  
+                     <div key={index} className='masker'>
+                        <div className='w-fit flex items-center '>
+                            {index===1 && 
+                                <div className='mr-[1vw] w-[10vw] rounded-md h-[6.9vw] top[1vw] relative bg-green-500 '></div>}
+                <h1 className='pt-[1.5vw] -mb-[2vw] uppercase  text-[8vw] leading-[7vw] font-bold font-["Founders_Grotesk"]'>{item}</h1>
+           </div>
             </div>
+                )
             })}
         </div>
-        <div className='border-t-[1px] border-zinc-800 mt-32 flex justify-between items-center py-5 px-20'> 
+        <div className='border-t-[1px] border-zinc-800 mt-20 flex justify-between items-center py-5 px-20'> 
             {["For public and private companines","Form the first pitch to IPO"].map((item,index)=>(
                 <p className='text-md font-light tracking-tight leading-none'>{item}</p>
                 ))}
