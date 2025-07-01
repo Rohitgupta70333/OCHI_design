@@ -38,8 +38,8 @@ const About = () => {
           </div>
         </div>
       </div>
-      <div>
-        
+      <div className='w-full border-t-[1px] mt-20 border-[#a1b562]'>
+
       </div>
     </div>
   )
