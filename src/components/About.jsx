@@ -38,8 +38,14 @@ const About = () => {
           </div>
         </div>
       </div>
-      <div className='w-full border-t-[1px] mt-20 border-[#a1b562]'>
-
+      <div className='flex gap-5 w-full border-t-[1px] pt-10 mt-20 border-[#a1b562]'>
+        <div className='w-1/2'>
+        <h1 className='text-7xl'>Our Approach:</h1>
+        <button className='px-10 uppercase py-6 bg-zinc-900 mt-10 rounded-full text-white gap-10 flex items-center'>Read More
+            <div className='w-2 h-2 bg-zinc-100 rounded-full'></div>
+        </button>
+        </div>
+        <div className='w-1/2 h-[70vh] rounded-3xl bg-[#85a420]'></div>
       </div>
     </div>
   )
