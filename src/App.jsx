@@ -1,8 +1,11 @@
 import About from './components/About'
+import CardsSection from './components/CardsSection'
 import Eyes from './components/Eyes'
+import Featured from './components/Featured.'
 import LandingPage from './components/LandingPage'
 import Marquee from './components/Marquee'
-import Navbar from './components/navbar'
+import Navbar from './components/navbar' 
+
 
 const App = () => {
   return (
@@ -12,6 +15,8 @@ const App = () => {
       <Marquee/>
       <About/>
       <Eyes/>
+      <Featured/>
+      <CardsSection/>
     </div>
   )
 }
