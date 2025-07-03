@@ -1,16 +1,22 @@
+import { motion } from 'framer-motion';
 import React from 'react'
 import { FaLongArrowAltUp } from "react-icons/fa";
 
 const LandingPage = () => {
+
   return (
-    <div className='w-full h-screen bg-zinc-900  pt-1'>
+    <div data-scroll data-scroll-scetion data-scroll-speed="-.3" className='w-full h-screen bg-zinc-900  pt-1'>
         <div className='textStructure mt-52 px-20'>
             {["we Create","Eye-Opening","Presentations"].map((item,index)=>{
                 return (  
                      <div key={index} className='masker'>
                         <div className='w-fit flex items-center '>
                             {index===1 && 
-                                <div className='mr-[1vw] w-[10vw] rounded-md h-[6.9vw] top[1vw] relative bg-green-500 '></div>}
+                                <motion.div 
+                                initial={{width: 0}} 
+                                animate={{width: "9vw"}}
+                                transition={{ease:[0.76,0,0.24,1], duration: 1.5 }} 
+                                 className='mr-[1vw] w-[10vw] rounded-md h-[6.9vw] top[1vw] relative bg-green-500 '></motion.div>}
                 <h1 className='pt-[1.5vw] -mb-[2vw] uppercase  text-[8vw] leading-[7vw] font-bold font-["Founders_Grotesk"]'>{item}</h1>
            </div>
             </div>
